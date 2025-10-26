@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>QR Code Seguro</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <script>
+        function gerarQRCode() {
+            const qrImg = document.getElementById("qrImage");
+            qrImg.src = "/qr?" + new Date().getTime(); // evita cache
+            qrImg.style.display = "block";
+        }
+    </script>
+</head>
+<body>
+    <section class="qr-section">
+        <h1>QR Code Seguro 🔒</h1>
+        <p>Geração automática com assinatura HMAC-SHA256</p>
+
+        <button onclick="gerarQRCode()">Gerar QR Code</button>
+
+        <div class="qr-result">
+            <img id="qrImage" alt="QR Code" style="display:none; margin-top:20px; border:2px solid #1E8A42; border-radius:10px;">
+        </div>
+    </section>
+</body>
+</html>

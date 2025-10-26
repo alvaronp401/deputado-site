@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* =========================================================
+   GLOBAL
+========================================================= */
+html, body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #F8F9FA;
+  color: #333;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+.site-header {
+  background: linear-gradient(90deg, #004AAD, #0076F7);
+  color: #fff;
+  padding: 20px 15px 25px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.header-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* =========================================================
+   LOGO
+========================================================= */
+.logo-box {
+  background: #fff;
+  border: 2px solid #004AAD;
+  border-radius: 20px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  max-width: 300px;
+  aspect-ratio: 1 / 1;
+}
+
+/* ✨ brilho da logo */
+.logo-box::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transform: skewX(-25deg);
+  animation: shine 4s infinite;
+}
+
+@keyframes shine {
+  0% { left: -75%; }
+  100% { left: 125%; }
+}
+
+.logo {
+  width: 115%;
+  max-width: 360px;
+  object-fit: contain;
+}
+
+/* =========================================================
+   TÍTULO HEADER + FRASE
+========================================================= */
+.titulo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+  max-width: 100%;
+  padding: 10px;
+}
+
+.titulo h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.6rem;
+  margin: 0;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+}
+
+.titulo p#frase {
+  margin-top: 8px;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #f1f1f1;
+  letter-spacing: 0.5px;
+  white-space: normal;
+  overflow: hidden;
+  word-break: break-word;
+  border-right: 2px solid rgba(255,255,255,0.8);
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+.layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1.5fr 1fr;
+  gap: 25px;
+  padding: 35px 60px 45px;
+  flex: 1;
+}
+
+.col {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.col:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+.col h2 {
+  color: #004AAD;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* =========================================================
+   MENU LATERAL
+========================================================= */
+.menu-lateral {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item {
+  display: block;
+  margin: 10px 0;
+  padding: 12px;
+  background-color: #004AAD;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+  background-color: #E22626;
+  transform: scale(1.04);
+}
+
+.menu-item.vermelho {
+  background-color: #E22626;
+}
+
+.menu-item.vermelho:hover {
+  background-color: #B91C1C;
+}
+
+.menu-item.whatsapp {
+  background-color: #25D366;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+}
+
+.menu-item.whatsapp:hover {
+  background-color: #1EBE5A;
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(37, 211, 102, 0.5);
+}
+
+/* =========================================================
+   BOTÕES
+========================================================= */
+.btn-instagram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(45deg, #E1306C, #FD1D1D, #F56040);
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 12px 25px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(255, 0, 64, 0.3);
+  transition: all 0.3s ease;
+  margin: 0 auto;
+}
+
+.btn-instagram:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(255, 0, 64, 0.5);
+}
+
+/* =========================================================
+   BOTÃO "CONHEÇA O PROFESSOR" + MÃO ANIMADA
+========================================================= */
+.botao-destaque {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn-azul-pulsante {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 28px;
+  background: linear-gradient(90deg, #007BFF, #0056D2);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 123, 255, 0.4);
+  animation: respirar 2.6s infinite ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.btn-azul-pulsante:hover {
+  transform: scale(1.05);
+}
+
+@keyframes respirar {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+/* 👉 Mão animada no desktop */
+.mao-animada {
+  color: #E22626;
+  font-size: 1.8rem;
+  animation: apontarLado 1.5s infinite ease-in-out;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+}
+
+@keyframes apontarLado {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
+
+/* =========================================================
+   MINI VLOG
+========================================================= */
+.mini-vlog {
+  text-align: center;
+}
+
+.mini-vlog .btn-instagram {
+  margin-top: 20px;
+}
+
+/* =========================================================
+   FOOTER
+========================================================= */
+footer {
+  background: #111;
+  color: #ccc;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: auto;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.3);
+}
+
+footer .social a {
+  color: #fff;
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+
+footer .social a:hover {
+  color: #0A66C2;
+}
+
+footer p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+footer a.email-link {
+  color: #007BFF;
+  text-decoration: none;
+}
+
+footer a.email-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   RESPONSIVIDADE — MÃO VIRADA PARA BAIXO
+========================================================= */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .titulo {
+    text-align: center;
+    align-items: center;
+  }
+
+  .titulo h1 {
+    font-size: 2rem;
+  }
+
+  .titulo p#frase {
+    font-size: 1rem;
+    border: none;
+  }
+
+  .botao-destaque {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mao-animada {
+    font-size: 1.8rem;
+    transform: rotate(90deg);
+    animation: apontarBaixo 1.5s infinite ease-in-out;
+  }
+
+  @keyframes apontarBaixo {
+    0%, 100% { transform: rotate(90deg) translateY(0); }
+    50% { transform: rotate(90deg) translateY(6px); }
+  }
+}

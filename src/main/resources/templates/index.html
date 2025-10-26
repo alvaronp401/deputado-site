@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prof. Jairon Pinheiro | Educação que Inspira</title>
+
+  <!-- ✅ CSS principal -->
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+
+  <!-- ✅ Font Awesome atualizado -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+  />
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-content">
+      <div class="logo-box fade-in">
+        <img src="/img/logo.png" alt="Logo Prof. Jairon Pinheiro" class="logo">
+      </div>
+
+      <div class="titulo fade-in">
+        <h1>Prof. Jairon Pinheiro</h1>
+        <p id="frase"></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="layout fade-in">
+    <!-- SEÇÃO 1 -->
+    <section class="col esquerda destaque-esquerda">
+      <h2>Conheça o Professor</h2>
+      <p>
+        Educador comprometido com a inclusão e o desenvolvimento humano,
+        atuando com foco em práticas inovadoras de ensino e políticas públicas
+        de acessibilidade.
+      </p>
+
+      <!-- 👇 Botão com mão lateral animada -->
+      <div class="botao-destaque">
+        <i class="fa-solid fa-hand-point-right mao-animada"></i>
+        <a href="/professor" class="btn-azul-pulsante">Conheça o Professor</a>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 -->
+    <section class="col centro mini-vlog">
+      <h2>Mini Vlog</h2>
+      <p>Acompanhe reflexões sobre inclusão, cidadania e educação transformadora.</p>
+      <a href="https://instagram.com/profjaironpinheiro" target="_blank" class="btn-instagram">
+        <i class="fab fa-instagram"></i> Ver no Instagram
+      </a>
+    </section>
+
+    <!-- SEÇÃO 3 -->
+    <aside class="col direita menu-lateral">
+      <a href="#" class="menu-item">Agenda</a>
+      <a href="#" class="menu-item">Palestras e Eventos</a>
+      <a href="#" class="menu-item">Sou Mãe Atípica</a>
+      <a href="#" class="menu-item">Espaço Professor</a>
+
+      <!-- Botão Instituto IFI -->
+      <a href="https://instagram.com/institutoifi" target="_blank" class="menu-item vermelho">
+        <i class="fa-solid fa-hand-holding-heart"></i> Instituto IFI
+      </a>
+
+      <!-- Botão WhatsApp -->
+      <a href="https://forms.gle/seu-formulario-aqui" target="_blank" class="menu-item whatsapp">
+        <i class="fab fa-whatsapp"></i> Participe do nosso grupo
+      </a>
+    </aside>
+  </main>
+
+  <!-- FOOTER LIMPO -->
+  <footer>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/álvaro-noronha-2075a5248" target="_blank" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+    <p>
+      📩 <strong>Entre em contato:</strong>
+      <a href="mailto:alvarolangtech@gmail.com" class="email-link">alvarolangtech@gmail.com</a>
+    </p>
+  </footer>
+
+  <!-- ⚙️ JAVASCRIPT -->
+  <script th:src="@{/js/main.js}"></script>
+</body>
+</html>
