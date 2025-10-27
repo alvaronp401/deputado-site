@@ -11,10 +11,17 @@ public class SecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http
-            .csrf(csrf -> csrf.disable()) // sem formulários dinâmicos por enquanto
+            .csrf(csrf -> csrf.disable()) // desativa CSRF (sem formulários dinâmicos por enquanto)
             .authorizeHttpRequests(auth -> auth
-                // 🔹 libera todas as pastas estáticas (CSS, JS, IMG)
-                .requestMatchers("/", "/qr", "/css/**", "/js/**", "/img/**").permitAll()
+                // 🔹 libera acesso às rotas públicas e arquivos estáticos
+                .requestMatchers(
+                    "/", 
+                    "/qr", 
+                    "/css/**", 
+                    "/js/**", 
+                    "/img/**", 
+                    "/favicon.ico" // ✅ libera o favicon
+                ).permitAll()
                 .anyRequest().authenticated()
             )
             .headers(headers -> headers

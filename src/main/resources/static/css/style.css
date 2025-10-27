@@ -310,6 +310,23 @@ footer a.email-link:hover {
   text-decoration: underline;
 }
 
+/* ✨ Badge DevSecOps */
+footer .devsecops {
+  color: #00D1B2;
+  font-weight: 600;
+  margin-left: 6px;
+  display: inline-block;
+  word-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  footer .devsecops {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.85rem;
+  }
+}
+
 /* =========================================================
    RESPONSIVIDADE — MÃO VIRADA PARA BAIXO
 ========================================================= */
