@@ -1,30 +1,32 @@
 <!DOCTYPE html>
 <html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prof. Jairon Pinheiro | Educação que Inspira</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prof. Jairon Pinheiro | Educação que Transforma</title>
 
-  <!-- ✅ CSS principal -->
-  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <!-- CSS principal -->
+  <link rel="stylesheet" th:href="@{/css/style.css}" />
 
-  <!-- ✅ Font Awesome atualizado -->
+  <!-- Font Awesome -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     crossorigin="anonymous"
   />
 
-  <!-- ✅ Favicon -->
-  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
 </head>
 
 <body>
+  <!-- ========================================================= -->
   <!-- HEADER -->
+  <!-- ========================================================= -->
   <header class="site-header">
     <div class="header-content">
       <div class="logo-box fade-in">
-        <img src="/img/logo.png" alt="Logo Prof. Jairon Pinheiro" class="logo">
+        <img src="/img/logo.png" alt="Logo Prof. Jairon Pinheiro" class="logo" />
       </div>
 
       <div class="titulo fade-in">
@@ -34,68 +36,114 @@
     </div>
   </header>
 
-  <!-- MAIN CONTENT -->
+  <!-- ========================================================= -->
+  <!-- CONTEÚDO PRINCIPAL -->
+  <!-- ========================================================= -->
   <main class="layout fade-in">
-    <!-- SEÇÃO 1 -->
+    <!-- COLUNA 1 -->
     <section class="col esquerda destaque-esquerda">
-      <h2>Conheça o Professor</h2>
+      <h2>Saiba mais!</h2>
       <p>
-        Educador comprometido com a inclusão e o desenvolvimento humano,
-        atuando com foco em práticas inovadoras de ensino e políticas públicas
-        de acessibilidade.
+        Educador comprometido com a inclusão, o desenvolvimento humano e a
+        conscientização, atuando com foco em práticas inovadoras de ensino e
+        políticas públicas de acessibilidade.
       </p>
 
-      <!-- 👇 Botão com mão lateral animada -->
       <div class="botao-destaque">
         <i class="fa-solid fa-hand-point-right mao-animada"></i>
         <a href="/professor" class="btn-azul-pulsante">Conheça o Professor</a>
       </div>
     </section>
 
-    <!-- SEÇÃO 2 -->
+    <!-- COLUNA 2 -->
     <section class="col centro mini-vlog">
       <h2>Mini Vlog</h2>
-      <p>Acompanhe reflexões sobre inclusão, cidadania e educação transformadora.</p>
-      <a href="https://instagram.com/profjaironpinheiro" target="_blank" class="btn-instagram">
+      <p>
+        Acompanhe reflexões sobre inclusão, cidadania e educação
+        transformadora.
+      </p>
+      <a
+        href="https://instagram.com/profjaironpinheiro"
+        target="_blank"
+        class="btn-instagram"
+      >
         <i class="fab fa-instagram"></i> Ver no Instagram
       </a>
     </section>
 
-    <!-- SEÇÃO 3 -->
+    <!-- COLUNA 3 -->
     <aside class="col direita menu-lateral">
       <a href="#" class="menu-item">Agenda</a>
       <a href="#" class="menu-item">Palestras e Eventos</a>
       <a href="#" class="menu-item">Sou Mãe Atípica</a>
       <a href="#" class="menu-item">Espaço Professor</a>
-
-      <!-- Botão Instituto IFI -->
-      <a href="https://instagram.com/institutoifi" target="_blank" class="menu-item vermelho">
+      <a
+        href="https://instagram.com/institutoifi"
+        target="_blank"
+        class="menu-item vermelho"
+      >
         <i class="fa-solid fa-hand-holding-heart"></i> Instituto IFI
       </a>
-
-      <!-- Botão WhatsApp -->
-      <a href="https://forms.gle/seu-formulario-aqui" target="_blank" class="menu-item whatsapp">
+      <a
+        href="https://forms.gle/seu-formulario-aqui"
+        target="_blank"
+        class="menu-item whatsapp"
+      >
         <i class="fab fa-whatsapp"></i> Participe do nosso grupo
       </a>
     </aside>
   </main>
 
-  <!-- FOOTER LIMPO -->
-  <footer>
-  <div class="social">
-    <a href="https://www.linkedin.com/in/álvaro-noronha-2075a5248" target="_blank" title="LinkedIn">
-      <i class="fab fa-linkedin"></i>
-    </a>
+  <!-- ========================================================= -->
+  <!-- REDE DE APOIADORES -->
+  <!-- ========================================================= -->
+  <!-- 
+  <section class="apoio">
+  <h2>Rede de Apoiadores</h2>
+  <p>Hoje somos <span id="contador-apoiadores">325</span> apoiadores!</p>
+
+  <div class="carrossel-apoiadores">
+    <div class="slide">
+      <img src="img/ap1.jpg" alt="Apoiador 1">
+      <img src="img/ap2.jpg" alt="Apoiador 2">
+      <img src="img/ap3.jpg" alt="Apoiador 3">
+      <img src="img/ap4.jpg" alt="Apoiador 4">
+      <img src="img/ap5.jpg" alt="Apoiador 5">
+      <img src="img/ap6.jpg" alt="Apoiador 6">
+      <img src="img/ap7.jpg" alt="Apoiador 7">
+    </div>
   </div>
 
-  <p>
-    📩 <strong>Entre em contato:</strong>
-    <a href="mailto:alvarolangtech@gmail.com" class="email-link">alvarolangtech@gmail.com</a>
-    <span class="devsecops">| DevSecOps 🔒</span>
-  </p>
-</footer>
+  <a href="#" class="btn-apoiador">
+    <i>💚</i> Seja um Apoiador!
+  </a>
+</section>-->
 
-  <!-- ⚙️ JAVASCRIPT -->
+
+  <!-- ========================================================= -->
+  <!-- FOOTER -->
+  <!-- ========================================================= -->
+  <footer>
+    <div class="social">
+      <a
+        href="https://www.linkedin.com/in/álvaro-noronha-2075a5248"
+        target="_blank"
+        title="LinkedIn"
+      >
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+
+    <p>
+      📩 <strong>Entre em contato:</strong>
+      <a href="mailto:alvarolangtech@gmail.com" class="email-link"
+        >alvarolangtech@gmail.com</a
+      >
+      <span class="devsecops">| DevSecOps 🔒</span>
+    </p>
+  </footer>
+
+  <!-- JS -->
   <script th:src="@{/js/main.js}"></script>
 </body>
 </html>

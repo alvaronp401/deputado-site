@@ -1,23 +1,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
 
 /* =========================================================
-   GLOBAL
+   🌐 GLOBAL
 ========================================================= */
 html, body {
   height: 100%;
   display: flex;
   flex-direction: column;
-}
-
-body {
-  font-family: 'Poppins', sans-serif;
   margin: 0;
+  font-family: 'Poppins', sans-serif;
   background: #F8F9FA;
   color: #333;
+  overflow-x: hidden;
 }
 
 /* =========================================================
-   HEADER
+   🟦 HEADER
 ========================================================= */
 .site-header {
   background: linear-gradient(90deg, #004AAD, #0076F7);
@@ -36,7 +34,7 @@ body {
 }
 
 /* =========================================================
-   LOGO
+   🔹 LOGO
 ========================================================= */
 .logo-box {
   background: #fff;
@@ -46,14 +44,13 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
   position: relative;
   overflow: hidden;
   max-width: 300px;
   aspect-ratio: 1 / 1;
 }
 
-/* ✨ brilho da logo */
 .logo-box::after {
   content: '';
   position: absolute;
@@ -61,7 +58,7 @@ body {
   left: -75%;
   width: 50%;
   height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.6), transparent);
   transform: skewX(-25deg);
   animation: shine 4s infinite;
 }
@@ -78,15 +75,14 @@ body {
 }
 
 /* =========================================================
-   TÍTULO HEADER + FRASE
+   🔹 TÍTULO HEADER
 ========================================================= */
 .titulo {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  text-align: left;
-  max-width: 100%;
   padding: 10px;
+  text-align: left;
 }
 
 .titulo h1 {
@@ -102,9 +98,6 @@ body {
   font-weight: 400;
   color: #f1f1f1;
   letter-spacing: 0.5px;
-  white-space: normal;
-  overflow: hidden;
-  word-break: break-word;
   border-right: 2px solid rgba(255,255,255,0.8);
   animation: blink 0.8s infinite;
 }
@@ -114,7 +107,7 @@ body {
 }
 
 /* =========================================================
-   LAYOUT
+   🧱 LAYOUT 3 COLUNAS
 ========================================================= */
 .layout {
   display: grid;
@@ -143,7 +136,7 @@ body {
 }
 
 /* =========================================================
-   MENU LATERAL
+   🧭 MENU LATERAL
 ========================================================= */
 .menu-lateral {
   display: flex;
@@ -180,17 +173,17 @@ body {
   background-color: #25D366;
   color: #fff;
   font-weight: 600;
-  box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  box-shadow: 0 4px 10px rgba(37,211,102,0.3);
 }
 
 .menu-item.whatsapp:hover {
   background-color: #1EBE5A;
   transform: scale(1.05);
-  box-shadow: 0 6px 14px rgba(37, 211, 102, 0.5);
+  box-shadow: 0 6px 14px rgba(37,211,102,0.5);
 }
 
 /* =========================================================
-   BOTÕES
+   🔹 BOTÕES GERAIS
 ========================================================= */
 .btn-instagram {
   display: inline-flex;
@@ -203,27 +196,44 @@ body {
   border-radius: 10px;
   padding: 12px 25px;
   text-decoration: none;
-  box-shadow: 0 4px 10px rgba(255, 0, 64, 0.3);
+  box-shadow: 0 4px 10px rgba(255,0,64,0.3);
   transition: all 0.3s ease;
-  margin: 0 auto;
+  margin: 20px auto 0;
 }
 
 .btn-instagram:hover {
   transform: scale(1.05);
-  box-shadow: 0 6px 14px rgba(255, 0, 64, 0.5);
+  box-shadow: 0 6px 14px rgba(255,0,64,0.5);
 }
 
 /* =========================================================
-   BOTÃO "CONHEÇA O PROFESSOR" + MÃO ANIMADA
+   💙 BOTÃO "CONHEÇA O PROFESSOR" + MÃO ANIMADA
 ========================================================= */
 .botao-destaque {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 12px;
-  margin-top: 18px;
+  gap: 10px;
+  margin-top: 20px;
+  width: 100%;
+  text-align: center;
 }
 
+/* Mão animada (desktop) */
+.mao-animada {
+  color: #E22626;
+  font-size: 1.8rem;
+  animation: apontarLado 1.5s infinite ease-in-out;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  flex-shrink: 0;
+}
+
+@keyframes apontarLado {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(6px); }
+}
+
+/* Botão azul pulsante */
 .btn-azul-pulsante {
   display: inline-flex;
   align-items: center;
@@ -235,7 +245,7 @@ body {
   font-weight: 700;
   border-radius: 10px;
   text-decoration: none;
-  box-shadow: 0 6px 18px rgba(0, 123, 255, 0.4);
+  box-shadow: 0 6px 18px rgba(0,123,255,0.4);
   animation: respirar 2.6s infinite ease-in-out;
   transition: transform 0.3s ease;
 }
@@ -249,32 +259,114 @@ body {
   50% { transform: scale(1.05); }
 }
 
-/* 👉 Mão animada no desktop */
-.mao-animada {
-  color: #E22626;
-  font-size: 1.8rem;
-  animation: apontarLado 1.5s infinite ease-in-out;
-  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
-}
-
-@keyframes apontarLado {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(6px); }
-}
-
 /* =========================================================
-   MINI VLOG
+   📹 MINI VLOG
 ========================================================= */
 .mini-vlog {
   text-align: center;
 }
 
-.mini-vlog .btn-instagram {
-  margin-top: 20px;
+/* =========================================================
+   🤝 REDE DE APOIADORES — FINAL AJUSTADA
+========================================================= */
+.apoio {
+  text-align: center;
+  background: #fff;
+  margin: 50px auto 80px;
+  padding: 40px 20px;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  max-width: 1000px;
+  width: 90%;
+}
+
+.apoio h2 {
+  font-family: 'Montserrat', sans-serif;
+  color: #004AAD;
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+
+.apoio p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+#contador-apoiadores {
+  font-weight: 700;
+  color: #25D366;
+  font-size: 1.3rem;
+}
+
+/* ===== Carrossel ===== */
+.carrossel-apoiadores {
+  overflow: hidden;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 25px;
+  position: relative;
+}
+
+.carrossel-apoiadores .slide {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: deslizar 22s linear infinite;
+}
+
+.carrossel-apoiadores img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 12px;
+  object-fit: cover;
+  border: 3px solid #004AAD;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.carrossel-apoiadores img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+@keyframes deslizar {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ===== Botão “Seja um Apoiador” ===== */
+.btn-apoiador {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #25D366;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 12px 24px;
+  text-decoration: none;
+  box-shadow: 0 5px 12px rgba(37,211,102,0.3);
+  transition: all 0.3s ease;
+  margin: 10px auto 0;
+  font-size: 1rem;
+}
+
+.btn-apoiador:hover {
+  background-color: #1EBE5A;
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(37,211,102,0.45);
+}
+
+.btn-apoiador i {
+  margin-right: 8px;
+  font-style: normal;
+  font-size: 1.2rem;
 }
 
 /* =========================================================
-   FOOTER
+   ⚙️ FOOTER
 ========================================================= */
 footer {
   background: #111;
@@ -296,11 +388,6 @@ footer .social a:hover {
   color: #0A66C2;
 }
 
-footer p {
-  margin-top: 10px;
-  line-height: 1.6;
-}
-
 footer a.email-link {
   color: #007BFF;
   text-decoration: none;
@@ -310,7 +397,6 @@ footer a.email-link:hover {
   text-decoration: underline;
 }
 
-/* ✨ Badge DevSecOps */
 footer .devsecops {
   color: #00D1B2;
   font-weight: 600;
@@ -319,16 +405,8 @@ footer .devsecops {
   word-wrap: break-word;
 }
 
-@media (max-width: 600px) {
-  footer .devsecops {
-    display: block;
-    margin-top: 6px;
-    font-size: 0.85rem;
-  }
-}
-
 /* =========================================================
-   RESPONSIVIDADE — MÃO VIRADA PARA BAIXO
+   📱 RESPONSIVIDADE (<= 900px)
 ========================================================= */
 @media (max-width: 900px) {
   .layout {
@@ -355,8 +433,11 @@ footer .devsecops {
     border: none;
   }
 
+  /* Mão acima do botão */
   .botao-destaque {
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 6px;
   }
 
@@ -369,5 +450,41 @@ footer .devsecops {
   @keyframes apontarBaixo {
     0%, 100% { transform: rotate(90deg) translateY(0); }
     50% { transform: rotate(90deg) translateY(6px); }
+  }
+
+  /* Rede de apoiadores responsiva */
+  .apoio {
+    margin: 30px 10px;
+    padding: 25px 10px;
+    max-width: 100%;
+  }
+
+  .carrossel-apoiadores {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .carrossel-apoiadores::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carrossel-apoiadores .slide {
+    display: flex;
+    animation: none;
+    justify-content: flex-start;
+  }
+
+  .carrossel-apoiadores img {
+    width: 80px;
+    height: 80px;
+    margin: 6px;
+    border-width: 2px;
+  }
+
+  .btn-apoiador {
+    width: 90%;
+    font-size: 0.95rem;
+    margin-top: 12px;
   }
 }
